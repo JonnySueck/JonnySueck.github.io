@@ -16,11 +16,11 @@ Imagine that you start a new position and you are tasked with building an airpla
 
 By applying an approach called problem decomposition, we can begin to break down a large and complex problem into manageble components that have their own responsiblities and requirements. By focusing on one piece at a time we can better understand the problem we're trying to solve and identify potential challenges. 
 
-One approach to problem decomposition is called mind mapping. You start off with writing the central problem and breaking it down into smaller categories. Afterwards you compartmentalize the categories into even smaller requirements, which starts to iluminate how each component joins and forms a solution to a complex problem.
+One approach to problem decomposition is called mind mapping. You start off with writing the central problem and break it down into smaller categories. Afterwards you compartmentalize the categories into even smaller requirements, which starts to iluminate how each component joins and forms a solution to a complex problem.
 
 ![Example of a mind map for an airplane]({{ 'images/Airplane Problem Decomposition Mind Map.png' || relative_url }})
 
-At the end of the day, building an airplane doesnt start with assembling the entire aircraft at once. It starts with understanding the individual components, how they function, and how they eventually come together to create something greater. 
+At the end of the day, building an airplane doesnt start with assembling the entire aircraft at once. It starts with understanding the individual components, how they function, and how they eventually come together to create something greater. By breaking down the problem, you are given further insite into how something works and will navigate a clearer development approach.
 
 As developers, we arent expected to have the answer for everything before we begin. What's important is developing the ability to ask the right questions, identifying the next step, and handling each task individually. 
 
